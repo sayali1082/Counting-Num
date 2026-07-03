@@ -1,0 +1,32 @@
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 60px;
+}
+
+.container {
+  background-color: white;
+  width: 300px;
+  margin: 0 auto;
+  padding: 30px;
+  border: 2px solid #333;
+  border-radius: 10px;
+}
+
+h1 {
+  color: #333;
+}
+
+#countDisplay {
+  font-size: 40px;
+  font-weight: bold;
+  color: #2b7a0b;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
